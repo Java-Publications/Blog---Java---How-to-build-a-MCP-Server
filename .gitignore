@@ -1,0 +1,23 @@
+# --- IDE / OS noise -----------------------------------------------------
+/.claude/
+/.idea/
+**/.DS_Store
+*.iml
+.vscode/
+
+# --- Maven build output -------------------------------------------------
+**/target/
+.mvn/wrapper/maven-wrapper.jar
+
+# --- Vaadin / Node frontend ---------------------------------------------
+/vaadin-ui/node_modules/
+/vaadin-ui/node/
+/vaadin-ui/package-lock.json
+/vaadin-ui/package.json
+/vaadin-ui/src/main/frontend/generated/
+/vaadin-ui/src/main/bundles/
+
+# --- Logs / misc temporaries --------------------------------------------
+*.log
+*.swp
+*~
